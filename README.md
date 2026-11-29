@@ -74,12 +74,12 @@ Sales-ETL-Pipeline/
 4. **Analytical Layer & Visualization (`create_view_sales.sql` & Power BI):**
    * Created a consolidated SQL View (`create_view_sales.sql`) to serve clean, joined data directly to Power BI.
    * Designed an executive dashboard featuring dynamic hierarchical slicers (City & Category), KPI cards, selective color-highlighted bar charts, and regional donut charts.
-
 ### 🚀 How to Run
+
 1. **Database Setup:** Execute `create_sales_tables.sql` and `create_view_sales.sql` in **SSMS**.
 2. **Install Python Libraries:**
    ```bash
-  `pip install -r requirements.txt`
+   pip install -r requirements.txt
    ```
 3. **Generate & Load Data:**
    ```bash
@@ -87,8 +87,6 @@ Sales-ETL-Pipeline/
    python sales_etl_pipeline.py
    ```
 4. **Explore Dashboard:** Open `Sales_Performance_Dashboard.pbix` in **Power BI Desktop** to interact with the visuals and filters.
-
----
 
 <a name="-النسخة-العربية"></a>
 ##  النسخة العربية
