@@ -25,6 +25,25 @@ This project demonstrates an end-to-end data engineering and business intelligen
 * **Data Visualization & BI:** Microsoft Power BI Desktop
 * **Version Control:** Git & GitHub
 
+  ### 🗄️ Database Architecture (English Version)
+
+The project database (`Sales_ETL_DB`) is designed using **Separated Schemas** to ensure data organization, access isolation, and future scalability. The system is structured into two main schemas and an analytical view:
+
+#### 1. 📥 Staging Schema (`staging`)
+Acts as the initial landing zone for raw records ingested from Excel datasets prior to final relational loading:
+* **`staging`** — Dedicated to isolating raw extracted data from production tables during validation and cleansing stages.
+
+#### 2. 💼 Sales Schema (`sales`)
+Represents the core relational layer containing normalized tables enforced with Primary and Foreign Key constraints (3 Tables):
+* **`sales.Customers`** — Customer profiles, core attributes, and regional city distribution **(Customers)**.
+* **`sales.Products`** — Product catalog, categories, and unit pricing **(Products)**.
+* **`sales.Orders`** — Transactional order records, quantities sold, and order dates linked to customers and products **(Orders)**.
+
+#### 3. 📊 Analytical Layer (`View`)
+Serves clean, pre-joined data directly to Business Intelligence tools (Power BI):
+* **`create_view_sales`** — A consolidated analytical SQL View joining customers, products, and orders to compute revenue and sales KPIs seamlessly **(Sales Analytical View)**.
+
+
 ### 📂 Repository Structure
 ```text
 ├── data/
