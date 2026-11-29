@@ -155,9 +155,8 @@ The relational structure spans **2 separated schemas** managing **3 normalized t
 
 ### 👨‍💻 | About the Developer
 
-**Omar Salman Abuhmoud**
-
-* 🎓 **Degree:** Bachelor's in Computer Science
-* 💻 **Specialization:** Database Programming & Development
-* 🐙 **GitHub Profile:** [omarabouhmoud](https://github.com)
+> **Omar Salman Abuhmoud**
+> * 🎓 **Degree:** Bachelor's in Computer Science
+> * 💼 **Specialization:** Database Programming & Development
+> * 💻 **GitHub Profile:** [omarabouhmoud](https://github.com)
 
