@@ -45,17 +45,21 @@ Serves clean, pre-joined data directly to Business Intelligence tools (Power BI)
 
 
 ### 📂 Repository Structure
+
 ```text
+Sales-ETL-Pipeline/
 ├── data/
-│   └── raw_sales_data.xlsx             # Synthetic multi-sheet raw Excel dataset
-├── create_sales_tables.sql             # DDL script for database, schemas, and relational tables
-├── create_view_sales.sql               # Analytical SQL View joining sales tables for Power BI
-├── generate_sales_data.py              # Generates synthetic data with intentional anomalies
-├── sales_etl_pipeline.py               # Main idempotent ETL pipeline (Extract, Clean, Load)
-├── Sales_Performance_Dashboard.pbix    # Interactive Power BI report file
-├── Sales_Performance_dashboard.png     # High-resolution preview of the final dashboard
-└── README.md                           # Bilingual project documentation
+│   └── raw_sales_data.xlsx          # Synthetic multi-sheet raw Excel dataset
+├── create_sales_tables.sql          # DDL script for database, schemas, and relational tables
+├── create_view_sales.sql            # Analytical SQL View joining sales tables for Power BI
+├── generate_sales_data.py           # Generates synthetic data with intentional anomalies
+├── sales_etl_pipeline.py            # Main idempotent ETL pipeline (Extract, Clean, Load)
+├── Sales_Performance_Dashboard.pbix # Interactive Power BI report file
+├── Sales_Performance_dashboard.png  # High-resolution preview of the final dashboard
+├── requirements.txt                 # Python dependencies required to run the pipeline
+└── README.md                        # Bilingual project documentation
 ```
+
 
 ### ⚙️ Pipeline Architecture & Workflow
 1. **Database Architecture (`create_sales_tables.sql`):**
@@ -75,7 +79,7 @@ Serves clean, pre-joined data directly to Business Intelligence tools (Power BI)
 1. **Database Setup:** Execute `create_sales_tables.sql` and `create_view_sales.sql` in **SSMS**.
 2. **Install Python Libraries:**
    ```bash
-   pip install pandas openpyxl sqlalchemy pyodbc faker
+  `pip install -r requirements.txt`
    ```
 3. **Generate & Load Data:**
    ```bash
