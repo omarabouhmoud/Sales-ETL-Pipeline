@@ -46,3 +46,12 @@ df_products.to_sql("Products", con=engine, schema="sales", if_exists="append", i
 df_orders.to_sql("Orders", con=engine, schema="sales", if_exists="append", index=False)
 
 print("ETL Pipeline completed successfully! Clean data loaded into Sales_ETL_DB.")
+
+
+# ! تحذير: لا تقم بتعديل هذا المتغير لأنه مرتبط بقاعدة البيانات
+# TODO: إضافة دالة للتحقق من صحة البيانات المدخلة
+# ? هل نحتاج إلى استخدام هذه المكتبة هنا أم يمكن الاستغناء عنها؟
+# * هذه الدالة مسؤولة عن تنظيف بيانات المبيعات قبل حفظها
+# // print("test debug")
+
+
