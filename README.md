@@ -1,12 +1,11 @@
 # 🚀 End-to-End Sales ETL Pipeline & BI Dashboard
-# 🚀 مشروع متكامل: هندسة بيانات المبيعات ولوحة ذكاء الأعمال
 
-[English Version](#-english-version) | [النسخة العربية](#-النسخة-العربية)
+[English ](#-english-version) | [ العربية](#-النسخة-العربية)
 
 ---
 
 <a name="-english-version"></a>
-## 🇬🇧 English Version
+##  English Version
 
 ### 📌 Project Overview
 This project demonstrates an end-to-end data engineering and business intelligence workflow. It features an automated, idempotent **Extract, Transform, and Load (ETL)** pipeline built with **Python** and **Microsoft SQL Server 2022**, culminating in an interactive executive dashboard built with **Power BI**. The pipeline simulates real-world data operations by generating messy Excel datasets, cleansing and validating records via **Pandas**, loading them into a normalized relational database (`Sales_ETL_DB`), creating analytical SQL views, and visualizing key sales KPIs.
@@ -69,7 +68,8 @@ This project demonstrates an end-to-end data engineering and business intelligen
 ---
 
 <a name="-النسخة-العربية"></a>
-## 🇸🇦 النسخة العربية
+##  النسخة العربية
+# 🚀 مشروع متكامل: هندسة بيانات المبيعات ولوحة ذكاء الأعمال
 
 ### 📌 نظرة عامة على المشروع
 يقدم هذا المشروع دورة حياة البيانات الكاملة بدءاً من هندسة البيانات وحتى ذكاء الأعمال. يتضمن المشروع بناء خط أنابيب بيانات مؤتمت وقابل لإعادة التشغيل (**Idempotent ETL Pipeline**) باستخدام **Python** و **Microsoft SQL Server 2022**، وصولاً إلى تصميم لوحة تحكم تنفيذية تفاعلية باستخدام **Power BI**. يحاكي المشروع بيئة العمل الواقعية عبر توليد بيانات خام تحتوي على أخطاء مقصودة، وتنظيفها والتحقق من جودتها باستخدام **Pandas**، وضخها في قاعدة بيانات علائقية منظمة (`Sales_ETL_DB`)، ثم بناء عروض تحليلية (**Views**) لربطها بلوحة المؤشرات.
