@@ -138,3 +138,26 @@ Serves clean, pre-joined data directly to Business Intelligence tools (Power BI)
 * **`create_view_sales`** — عرض تحليلي موحد (`SQL View`) يربط جداول العملاء والمنتجات والطلبات لحساب الإيرادات ومؤشرات الأداء الرئيسية تلقائياً **(عرض المبيعات التحليلي)**.
 
 ---
+
+### 📊 Relational Database Schema Architecture
+
+The relational structure spans **2 separated schemas** managing **3 normalized tables** alongside an **analytical SQL view**, seamlessly organized for modular data management:
+
+| Schema | Table / View Name (English) | الوصف باللغة العربية (Description) |
+| :--- | :--- | :--- |
+| **staging** *(Staging)* | `staging` *(Schema Layer)* | منطقة الاستقبال الأولية وعزل البيانات الخام المستخرجة من الإكسل قبل المعالجة |
+| **sales** *(Core Sales)* | `sales.Customers` | السجل الشامل لبيانات العملاء، الملفات التعريفية، والتوزيع الجغرافي للمدن |
+| | `sales.Products` | كتالوج المنتجات، الفئات الرئيسية، والأسعار المعتمدة لكل صنف |
+| | `sales.Orders` | سجل المعاملات والطلبات، الكميات المباعة، وتواريخ التنفيذ المرتبطة بالعملاء والمنتجات |
+| **dbo / sales** *(Analytics)* | `create_view_sales` *(View)* | عرض تحليلي موحد يربط الجداول العلائقية لحساب الإيرادات ومؤشرات الأداء في Power BI |
+
+---
+
+### 👨‍💻 | About the Developer
+
+**Omar Salman Abuhmoud**
+
+* 🎓 **Degree:** Bachelor's in Computer Science
+* 💻 **Specialization:** Database Programming & Development
+* 🐙 **GitHub Profile:** [omarabouhmoud](https://github.com)
+
