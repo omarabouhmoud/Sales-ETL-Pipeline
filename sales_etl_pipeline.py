@@ -53,5 +53,3 @@ print("ETL Pipeline completed successfully! Clean data loaded into Sales_ETL_DB.
 # ? هل نحتاج إلى استخدام هذه المكتبة هنا أم يمكن الاستغناء عنها؟
 # * هذه الدالة مسؤولة عن تنظيف بيانات المبيعات قبل حفظها
 # // print("test debug")
-
-
