@@ -19,3 +19,15 @@ GO
 
 SELECT TOP 5 * FROM sales.vw_SalesSummary;
 
+
+select top 10 * from sales.vw_SalesSummary
+
+
+select * from sales.vw_SalesSummary 
+
+select * from sales.vw_SalesSummary 
+where city = 'Tabuk';
+
+select * from  sales.Customers;
+
+select top 7 * from  sales.Customers;
