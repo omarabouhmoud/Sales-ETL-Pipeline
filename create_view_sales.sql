@@ -1,7 +1,7 @@
 USE Sales_ETL_DB;
 GO
 
-CREATE VIEW sales.vw_SalesSummary AS
+--CREATE VIEW sales.vw_SalesSummary AS
 SELECT 
     o.order_id,
     o.order_date,
@@ -31,3 +31,12 @@ where city = 'Tabuk';
 select * from  sales.Customers;
 
 select top 7 * from  sales.Customers;
+
+select * from sales.vw_SalesSummary 
+where city = 'Riyadh';
+
+select * from sales.vw_SalesSummary 
+where city = 'Dammam';
+
+select * from sales.vw_SalesSummary 
+where city = 'Jeddah';
