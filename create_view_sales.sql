@@ -32,11 +32,22 @@ select * from  sales.Customers;
 
 select top 7 * from  sales.Customers;
 
-select * from sales.vw_SalesSummary 
-where city = 'Riyadh';
+-- ==========================================
+-- 1. Riyadh City Sales Summary Query
+-- ==========================================
+SELECT * FROM sales.vw_SalesSummary 
+WHERE city = 'Riyadh';
 
-select * from sales.vw_SalesSummary 
-where city = 'Dammam';
 
-select * from sales.vw_SalesSummary 
-where city = 'Jeddah';
+-- ==========================================
+-- 2. Dammam City Sales Summary Query
+-- ==========================================
+SELECT * FROM sales.vw_SalesSummary 
+WHERE city = 'Dammam';
+
+
+-- ==========================================
+-- 3. Jeddah City Sales Summary Query
+-- ==========================================
+SELECT * FROM sales.vw_SalesSummary 
+WHERE city = 'Jeddah';
