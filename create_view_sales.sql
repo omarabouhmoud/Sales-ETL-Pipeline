@@ -17,6 +17,33 @@ JOIN sales.Customers c ON o.customer_id = c.customer_id
 JOIN sales.Products p ON o.product_id = p.product_id;
 GO
 
+-- ==========================================
+-- 1. Tabuk City Sales Summary Query
+-- ==========================================
+select * from sales.vw_SalesSummary 
+where city = 'Tabuk';
+
+-- ==========================================
+-- 2. Riyadh City Sales Summary Query
+-- ==========================================
+SELECT * FROM sales.vw_SalesSummary 
+WHERE city = 'Riyadh';
+
+
+-- ==========================================
+-- 3. Dammam City Sales Summary Query
+-- ==========================================
+SELECT * FROM sales.vw_SalesSummary 
+WHERE city = 'Dammam';
+
+
+-- ==========================================
+-- 4. Jeddah City Sales Summary Query
+-- ==========================================
+SELECT * FROM sales.vw_SalesSummary 
+WHERE city = 'Jeddah';
+
+
 SELECT TOP 5 * FROM sales.vw_SalesSummary;
 
 
@@ -25,29 +52,7 @@ select top 10 * from sales.vw_SalesSummary
 
 select * from sales.vw_SalesSummary 
 
-select * from sales.vw_SalesSummary 
-where city = 'Tabuk';
 
 select * from  sales.Customers;
 
 select top 7 * from  sales.Customers;
-
--- ==========================================
--- 1. Riyadh City Sales Summary Query
--- ==========================================
-SELECT * FROM sales.vw_SalesSummary 
-WHERE city = 'Riyadh';
-
-
--- ==========================================
--- 2. Dammam City Sales Summary Query
--- ==========================================
-SELECT * FROM sales.vw_SalesSummary 
-WHERE city = 'Dammam';
-
-
--- ==========================================
--- 3. Jeddah City Sales Summary Query
--- ==========================================
-SELECT * FROM sales.vw_SalesSummary 
-WHERE city = 'Jeddah';
