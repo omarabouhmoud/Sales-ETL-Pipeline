@@ -45,30 +45,30 @@ WHERE city = 'Jeddah';
 
 
 -- ==========================================
--- 1. Retrieve Top 5 Sales Summary Records
+-- Retrieve Top 5 Sales Summary Records
 -- ==========================================
 SELECT TOP 5 * FROM sales.vw_SalesSummary;
 
 
 -- ==========================================
--- 2. Retrieve Top 10 Sales Summary Records
+-- Retrieve Top 10 Sales Summary Records
 -- ==========================================
 SELECT TOP 10 * FROM sales.vw_SalesSummary;
 
 
 -- ==========================================
--- 3. Retrieve All Sales Summary Records
+-- Retrieve All Sales Summary Records
 -- ==========================================
 SELECT * FROM sales.vw_SalesSummary;
 
 
 -- ==========================================
--- 4. Retrieve All Customer Records
+-- Retrieve All Customer Records
 -- ==========================================
 SELECT * FROM sales.Customers;
 
 
 -- ==========================================
--- 5. Retrieve Top 7 Customer Records
+-- Retrieve Top 7 Customer Records
 -- ==========================================
 SELECT TOP 7 * FROM sales.Customers;
