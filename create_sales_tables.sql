@@ -36,19 +36,37 @@ CREATE TABLE sales.Orders (
 );
 GO
 
-
-select * from sales.Orders;
-
-
-select * from sales.Products;
-
-
-select * from sales.Customers;
+-- ==========================================
+-- Retrieve All Order Records
+-- ==========================================
+SELECT * FROM sales.Orders;
 
 
-select DISTINCT city from sales.Customers;
+-- ==========================================
+-- Retrieve All Product Records
+-- ==========================================
+SELECT * FROM sales.Products;
 
 
-select MAX(unit_price)unit_price  from sales.Products;
+-- ==========================================
+-- Retrieve All Customer Records
+-- ==========================================
+SELECT * FROM sales.Customers;
 
-select * from sales.Products;
+
+-- ==========================================
+-- Retrieve Unique Cities from Customers
+-- ==========================================
+SELECT DISTINCT city FROM sales.Customers;
+
+
+-- ==========================================
+-- Retrieve Maximum Product Unit Price
+-- ==========================================
+SELECT MAX(unit_price) AS unit_price FROM sales.Products;
+
+
+-- ==========================================
+-- Retrieve All Product Records
+-- ==========================================
+SELECT * FROM sales.Products;
