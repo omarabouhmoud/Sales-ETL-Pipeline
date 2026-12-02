@@ -44,15 +44,31 @@ SELECT * FROM sales.vw_SalesSummary
 WHERE city = 'Jeddah';
 
 
+-- ==========================================
+-- 1. Retrieve Top 5 Sales Summary Records
+-- ==========================================
 SELECT TOP 5 * FROM sales.vw_SalesSummary;
 
 
-select top 10 * from sales.vw_SalesSummary
+-- ==========================================
+-- 2. Retrieve Top 10 Sales Summary Records
+-- ==========================================
+SELECT TOP 10 * FROM sales.vw_SalesSummary;
 
 
-select * from sales.vw_SalesSummary 
+-- ==========================================
+-- 3. Retrieve All Sales Summary Records
+-- ==========================================
+SELECT * FROM sales.vw_SalesSummary;
 
 
-select * from  sales.Customers;
+-- ==========================================
+-- 4. Retrieve All Customer Records
+-- ==========================================
+SELECT * FROM sales.Customers;
 
-select top 7 * from  sales.Customers;
+
+-- ==========================================
+-- 5. Retrieve Top 7 Customer Records
+-- ==========================================
+SELECT TOP 7 * FROM sales.Customers;
