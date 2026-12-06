@@ -70,3 +70,8 @@ SELECT MAX(unit_price) AS unit_price FROM sales.Products;
 -- Retrieve All Product Records
 -- ==========================================
 SELECT * FROM sales.Products;
+
+-- ==========================================
+-- Retrieve avg Product Unit Price
+-- ==========================================
+SELECT avg(unit_price) AS avg_unit_price FROM sales.Products;
