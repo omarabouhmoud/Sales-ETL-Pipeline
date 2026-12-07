@@ -1,6 +1,8 @@
 USE Sales_ETL_DB;
 GO
-
+-- ---------------------------
+-- create view vw_SalesSummary
+------------------------------
 --CREATE VIEW sales.vw_SalesSummary AS
 SELECT 
     o.order_id,
