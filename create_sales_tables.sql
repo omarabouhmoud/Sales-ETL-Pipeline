@@ -75,3 +75,4 @@ SELECT * FROM sales.Products;
 -- Retrieve avg Product Unit Price
 -- ==========================================
 SELECT avg(unit_price) AS avg_unit_price FROM sales.Products;
+
