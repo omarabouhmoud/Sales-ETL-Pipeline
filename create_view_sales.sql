@@ -74,3 +74,7 @@ SELECT * FROM sales.Customers;
 -- Retrieve Top 7 Customer Records
 -- ==========================================
 SELECT TOP 7 * FROM sales.Customers;
+
+
+
+
