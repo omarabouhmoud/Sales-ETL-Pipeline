@@ -80,7 +80,3 @@ SELECT TOP 7 * FROM sales.Customers;
 -- Retrieve Top 20 Customer Records
 -- ==========================================
 SELECT TOP 20 * FROM sales.Customers;
-
-
-
-
