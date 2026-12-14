@@ -8,7 +8,7 @@ GO
 -- 2. Create schemas to organize raw and clean data layers
 CREATE SCHEMA staging;
 GO
-
+-- 2. Create schemas to organize raw and clean data layers
 CREATE SCHEMA sales;
 GO
 
