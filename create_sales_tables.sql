@@ -8,11 +8,11 @@ GO
 -- 2. Create schemas to organize raw and clean data layers
 CREATE SCHEMA staging;
 GO
--- 2. Create schemas to organize raw and clean data layers
+-- 3. Create schemas to organize raw and clean data layers
 CREATE SCHEMA sales;
 GO
 
--- 3. Create core tables inside the 'sales' schema
+-- 4. Create core tables inside the 'sales' schema
 CREATE TABLE sales.Customers (
     customer_id INT PRIMARY KEY,
     full_name VARCHAR(150) NOT NULL,
