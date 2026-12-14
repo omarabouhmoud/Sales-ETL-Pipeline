@@ -76,3 +76,7 @@ SELECT * FROM sales.Products;
 -- ==========================================
 SELECT avg(unit_price) AS avg_unit_price FROM sales.Products;
 
+-- ==========================================
+-- select in sales.Orders where product_id = 4
+-- ==========================================
+select * from sales.Orders where product_id = 4;
