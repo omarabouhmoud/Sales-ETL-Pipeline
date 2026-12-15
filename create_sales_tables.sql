@@ -65,7 +65,6 @@ SELECT DISTINCT city FROM sales.Customers;
 -- ==========================================
 SELECT MAX(unit_price) AS unit_price FROM sales.Products;
 
-
 -- ==========================================
 -- Retrieve All Product Records
 -- ==========================================
