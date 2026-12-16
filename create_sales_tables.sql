@@ -1,4 +1,6 @@
+-- ========================================================
 -- 1. Create a dedicated database for the Sales ETL project
+-- ========================================================
 CREATE DATABASE Sales_ETL_DB;
 GO
 
