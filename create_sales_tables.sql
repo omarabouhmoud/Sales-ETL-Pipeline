@@ -12,14 +12,14 @@ CREATE SCHEMA staging;
 GO
 
 -- ===========================================================
--- Created the 'sales' schema for clean, production-ready data
+-- 3. Created the 'sales' schema for clean, production-ready data
 -- ===========================================================
 -- Schema for clean, production-ready data
 CREATE SCHEMA sales;
 GO
 
 -- ========================================================
--- 3. Create core tables inside the 'sales.Customers' schema
+-- 4. Create core tables inside the 'sales.Customers' schema
 -- ========================================================
 CREATE TABLE sales.Customers (
     customer_id INT PRIMARY KEY,
@@ -28,7 +28,7 @@ CREATE TABLE sales.Customers (
     email VARCHAR(150)
 );
 -- ========================================================
--- 4. Create core tables inside the 'sales.Products' schema
+-- 5. Create core tables inside the 'sales.Products' schema
 -- ========================================================
 CREATE TABLE sales.Products (
     product_id INT PRIMARY KEY,
@@ -38,7 +38,7 @@ CREATE TABLE sales.Products (
 );
 
 -- ========================================================
--- 5. Create core tables inside the 'sales.Products' schema
+-- 6. Create core tables inside the 'sales.Products' schema
 -- ========================================================
 CREATE TABLE sales.Orders (
     order_id INT PRIMARY KEY,
