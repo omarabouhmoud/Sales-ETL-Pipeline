@@ -12,20 +12,28 @@ GO
 CREATE SCHEMA sales;
 GO
 
--- 3. Create core tables inside the 'sales' schema
+-- ========================================================
+-- 3. Create core tables inside the 'sales.Customers' schema
+-- ========================================================
 CREATE TABLE sales.Customers (
     customer_id INT PRIMARY KEY,
     full_name VARCHAR(150) NOT NULL,
     city VARCHAR(100),
     email VARCHAR(150)
 );
-
+-- ========================================================
+-- 3. Create core tables inside the 'sales.Products' schema
+-- ========================================================
 CREATE TABLE sales.Products (
     product_id INT PRIMARY KEY,
     product_name VARCHAR(150) NOT NULL,
     category VARCHAR(100),
     unit_price DECIMAL(10, 2) NOT NULL
 );
+
+-- ========================================================
+-- 3. Create core tables inside the 'sales.Products' schema
+-- ========================================================
 
 CREATE TABLE sales.Orders (
     order_id INT PRIMARY KEY,
