@@ -4,11 +4,17 @@ GO
 
 USE Sales_ETL_DB;
 GO
-
+-- =======================================================
 -- 2. Create schemas to organize raw and clean data layers
+-- =======================================================
+-- Schema for raw incoming data
 CREATE SCHEMA staging;
 GO
 
+-- ===========================================================
+-- Created the 'sales' schema for clean, production-ready data
+-- ===========================================================
+-- Schema for clean, production-ready data
 CREATE SCHEMA sales;
 GO
 
@@ -22,7 +28,7 @@ CREATE TABLE sales.Customers (
     email VARCHAR(150)
 );
 -- ========================================================
--- 3. Create core tables inside the 'sales.Products' schema
+-- 4. Create core tables inside the 'sales.Products' schema
 -- ========================================================
 CREATE TABLE sales.Products (
     product_id INT PRIMARY KEY,
@@ -32,9 +38,8 @@ CREATE TABLE sales.Products (
 );
 
 -- ========================================================
--- 3. Create core tables inside the 'sales.Products' schema
+-- 5. Create core tables inside the 'sales.Products' schema
 -- ========================================================
-
 CREATE TABLE sales.Orders (
     order_id INT PRIMARY KEY,
     customer_id INT FOREIGN KEY REFERENCES sales.Customers(customer_id),
