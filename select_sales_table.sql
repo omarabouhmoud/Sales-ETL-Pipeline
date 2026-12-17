@@ -31,6 +31,19 @@ FROM sales.Products;
 SELECT AVG(unit_price) AS avg_unit_price 
 FROM sales.Products;
 
+-- ===============================================================
+-- Total Revenue by Product and Category (Top-Performing Products)
+-- ===============================================================
+SELECT 
+    p.product_name,
+    p.category,
+    SUM(o.quantity) AS total_units_sold,
+    SUM(o.quantity * p.unit_price) AS total_revenue
+FROM sales.Orders o
+INNER JOIN sales.Products p ON o.product_id = p.product_id
+GROUP BY p.product_name, p.category
+ORDER BY total_revenue DESC;
+
 -- ==========================================================
 -- Total Sales and Order Count by City (Regional Performance)
 -- ==========================================================
