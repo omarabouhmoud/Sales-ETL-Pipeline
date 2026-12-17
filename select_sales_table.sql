@@ -1,40 +1,36 @@
-
--- ==========================================
--- Retrieve All Order Records
--- ==========================================
-SELECT * FROM sales.Orders;
+USE Sales_ETL_DB;
+GO
 
 
 -- ==========================================
--- Retrieve All Product Records
--- ==========================================
-SELECT * FROM sales.Products;
-
-
--- ==========================================
--- Retrieve All Customer Records
+-- 1. Retrieve All Records from Core Tables
 -- ==========================================
 SELECT * FROM sales.Customers;
+
+SELECT * FROM sales.Products;
+
+SELECT * FROM sales.Orders;
 
 
 -- ==========================================
 -- Retrieve Unique Cities from Customers
 -- ==========================================
-SELECT DISTINCT city FROM sales.Customers;
+SELECT DISTINCT city 
+FROM sales.Customers;
 
 
 -- ==========================================
 -- Retrieve Maximum Product Unit Price
 -- ==========================================
-SELECT MAX(unit_price) AS unit_price FROM sales.Products;
+SELECT MAX(unit_price) AS unit_price 
+FROM sales.Products;
 
 -- ==========================================
--- Retrieve All Product Records
+-- Retrieve Average Product Unit Price
 -- ==========================================
-SELECT * FROM sales.Products;
+SELECT AVG(unit_price) AS avg_unit_price 
+FROM sales.Products;
 
-select * from sales.Orders where product_id = 4; No newline at end of file
-select * from sales.Orders where product_id = 4;
 
 -- ============================================================================================
 -- Check for foreign key relationships between tables and display details of the linked columns
