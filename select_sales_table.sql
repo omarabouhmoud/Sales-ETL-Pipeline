@@ -31,6 +31,19 @@ FROM sales.Products;
 SELECT AVG(unit_price) AS avg_unit_price 
 FROM sales.Products;
 
+-- ==========================================================
+-- Total Sales and Order Count by City (Regional Performance)
+-- ==========================================================
+SELECT 
+    c.city,
+    COUNT(o.order_id) AS total_orders,
+    SUM(o.quantity) AS total_units_sold,
+    SUM(o.quantity * p.unit_price) AS total_revenue
+FROM sales.Orders o
+INNER JOIN sales.Customers c ON o.customer_id = c.customer_id
+INNER JOIN sales.Products p ON o.product_id = p.product_id
+GROUP BY c.city
+ORDER BY total_revenue DESC;
 
 -- ============================================================================================
 -- Check for foreign key relationships between tables and display details of the linked columns
@@ -47,3 +60,5 @@ INNER JOIN sys.tables tr ON fk.referenced_object_id = tr.object_id
 INNER JOIN sys.foreign_key_columns fkc ON fk.object_id = fkc.constraint_object_id
 INNER JOIN sys.columns cp ON fkc.parent_object_id = cp.object_id AND fkc.parent_column_id = cp.column_id
 INNER JOIN sys.columns cr ON fkc.referenced_object_id = cr.object_id AND fkc.referenced_column_id = cr.column_id;
+
+
