@@ -75,3 +75,27 @@ INNER JOIN sys.columns cp ON fkc.parent_object_id = cp.object_id AND fkc.parent_
 INNER JOIN sys.columns cr ON fkc.referenced_object_id = cr.object_id AND fkc.referenced_column_id = cr.column_id;
 
 
+
+SELECT COUNT(order_id), quantity
+FROM sales.Orders
+GROUP BY quantity;
+
+
+
+SELECT 
+    quantity,
+    COUNT(order_id) AS total_orders
+FROM sales.Orders
+GROUP BY quantity
+ORDER BY quantity ASC;
+
+
+SELECT 
+    quantity,
+    COUNT(order_id) AS total_orders,
+    SUM(quantity) AS total_units_sold
+FROM sales.Orders
+GROUP BY quantity
+HAVING COUNT(order_id) > 5
+ORDER BY quantity ASC;
+
