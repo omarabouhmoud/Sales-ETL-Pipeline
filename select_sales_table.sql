@@ -99,3 +99,16 @@ GROUP BY quantity
 HAVING COUNT(order_id) > 5
 ORDER BY quantity ASC;
 
+
+SELECT 
+    order_id,
+    customer_id,
+    order_date,
+    quantity AS CurrentQuantity,
+    LAG(quantity, 1, 0) OVER (
+        PARTITION BY customer_id 
+        ORDER BY order_date, order_id
+    ) AS PreviousQuantity
+FROM sales.Orders
+ORDER BY customer_id, order_date;
+
