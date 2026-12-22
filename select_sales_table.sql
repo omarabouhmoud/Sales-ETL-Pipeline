@@ -99,7 +99,7 @@ GROUP BY quantity
 HAVING COUNT(order_id) > 5
 ORDER BY quantity ASC;
 
-
+ --  LAG
 SELECT 
     order_id,
     customer_id,
@@ -112,3 +112,25 @@ SELECT
 FROM sales.Orders
 ORDER BY customer_id, order_date;
 
+-- GROUP BY
+
+SELECT 
+    MAX(order_id) AS order_id,
+    order_date
+FROM sales.Orders
+GROUP BY 
+    order_date
+ORDER BY 
+    order_id asc;
+
+    -- having 
+    SELECT 
+    MAX(order_id) AS order_id,
+    order_date
+FROM sales.Orders
+GROUP BY 
+    order_date
+HAVING 
+    MAX(order_id) > 1021
+ORDER BY 
+    order_id DESC;
