@@ -74,14 +74,34 @@ INNER JOIN sys.foreign_key_columns fkc ON fk.object_id = fkc.constraint_object_i
 INNER JOIN sys.columns cp ON fkc.parent_object_id = cp.object_id AND fkc.parent_column_id = cp.column_id
 INNER JOIN sys.columns cr ON fkc.referenced_object_id = cr.object_id AND fkc.referenced_column_id = cr.column_id;
 
+-- ============================================================================================
+-- Check for foreign key relationships between tables and display details of the linked columns
+-- ============================================================================================
+SELECT 
+    fk.name AS ForeignKeyName,
+    tp.name AS ParentTable,
+    cp.name AS ParentColumn,
+    tr.name AS ReferencedTable,
+    cr.name AS ReferencedColumn
+FROM sys.foreign_keys fk
+INNER JOIN sys.tables tp ON fk.parent_object_id = tp.object_id
+INNER JOIN sys.tables tr ON fk.referenced_object_id = tr.object_id
+INNER JOIN sys.foreign_key_columns fkc ON fk.object_id = fkc.constraint_object_id
+INNER JOIN sys.columns cp ON fkc.parent_object_id = cp.object_id AND fkc.parent_column_id = cp.column_id
+INNER JOIN sys.columns cr ON fkc.referenced_object_id = cr.object_id AND fkc.referenced_column_id = cr.column_id;
 
 
+-- ============================================================================================
+-- Count the total number of orders grouped by order quantity
+-- ============================================================================================
 SELECT COUNT(order_id), quantity
 FROM sales.Orders
 GROUP BY quantity;
 
 
-
+-- ============================================================================================
+-- Count total orders per quantity and sort the results in ascending order
+-- ============================================================================================
 SELECT 
     quantity,
     COUNT(order_id) AS total_orders
@@ -90,6 +110,9 @@ GROUP BY quantity
 ORDER BY quantity ASC;
 
 
+-- ============================================================================================
+-- Calculate total orders and units sold per quantity, filtering for quantities with more than 5 orders
+-- ============================================================================================
 SELECT 
     quantity,
     COUNT(order_id) AS total_orders,
@@ -99,7 +122,10 @@ GROUP BY quantity
 HAVING COUNT(order_id) > 5
 ORDER BY quantity ASC;
 
- --  LAG
+
+-- ============================================================================================
+-- Compare each customer's current order quantity with their previous order quantity using LAG
+-- ============================================================================================
 SELECT 
     order_id,
     customer_id,
@@ -112,8 +138,10 @@ SELECT
 FROM sales.Orders
 ORDER BY customer_id, order_date;
 
--- GROUP BY
 
+-- ============================================================================================
+-- Retrieve the highest order ID for each order date, sorted in ascending order
+-- ============================================================================================
 SELECT 
     MAX(order_id) AS order_id,
     order_date
@@ -121,10 +149,13 @@ FROM sales.Orders
 GROUP BY 
     order_date
 ORDER BY 
-    order_id asc;
+    order_id ASC;
 
-    -- having 
-    SELECT 
+
+-- ============================================================================================
+-- Retrieve the highest order ID per date where the max order ID is greater than 1021, sorted descending
+-- ============================================================================================
+SELECT 
     MAX(order_id) AS order_id,
     order_date
 FROM sales.Orders
@@ -134,3 +165,6 @@ HAVING
     MAX(order_id) > 1021
 ORDER BY 
     order_id DESC;
+
+
+
