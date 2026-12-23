@@ -149,6 +149,3 @@ HAVING
     MAX(order_id) > 1021
 ORDER BY 
     order_id DESC;
-
-
-
