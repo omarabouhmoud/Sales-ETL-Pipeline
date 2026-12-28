@@ -135,7 +135,6 @@ GROUP BY
 ORDER BY 
     order_id ASC;
 
-
 -- ============================================================================================
 -- Retrieve the highest order ID per date where the max order ID is greater than 1021, sorted descending
 -- ============================================================================================
