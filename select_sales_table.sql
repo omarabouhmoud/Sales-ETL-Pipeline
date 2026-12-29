@@ -1,7 +1,6 @@
 USE Sales_ETL_DB;
 GO
 
-
 -- ==========================================
 -- 1. Retrieve All Records from Core Tables
 -- ==========================================
@@ -81,7 +80,6 @@ INNER JOIN sys.columns cr ON fkc.referenced_object_id = cr.object_id AND fkc.ref
 SELECT COUNT(order_id), quantity
 FROM sales.Orders
 GROUP BY quantity;
-
 
 -- ============================================================================================
 -- Count total orders per quantity and sort the results in ascending order
