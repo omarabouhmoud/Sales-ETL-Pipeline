@@ -10,7 +10,6 @@ SELECT * FROM sales.Products;
 
 SELECT * FROM sales.Orders;
 
-
 -- ==========================================
 -- Retrieve Unique Cities from Customers
 -- ==========================================
